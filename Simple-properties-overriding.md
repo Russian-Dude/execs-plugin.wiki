@@ -3,3 +3,5 @@ Most of the exECS core elements implemented as interfaces in order not to restri
 Those properties are:
 * `insideEntities` property of PoolableComponent
 * `world` property of ObservableCompomponent
+* `insideEntitiesSet` property of RichComponent
+* `entityId` property of UniqueComponent
