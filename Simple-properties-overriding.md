@@ -5,3 +5,4 @@ Those properties are:
 * `world` property of ObservableCompomponent
 * `insideEntitiesSet` property of RichComponent
 * `entityId` property of UniqueComponent
+* `pool` property of Poolable
