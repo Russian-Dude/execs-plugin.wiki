@@ -16,9 +16,16 @@ After:
 ```kotlin
 class MyPoolableClass : Poolable {
 
+    @JvmField
+    @Transient
     override var pool: Pool<Poolable>? = null
 
     companion object {
+
+        @JvmField
+        @JvmStatic
+        @Transient
+        @GeneratedDefaultPoolProperty(MyPoolableClass::class)
         val execs_generated_pool_for_MyPoolableClass = Pool { MyPoolableClass() }
     }
 }
