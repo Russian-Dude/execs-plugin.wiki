@@ -1,4 +1,4 @@
-Systems and SingletonEntities are WorldAccessors. The code examples below show the optimizations of Systems, but the same applies to SingletonEntities.
+[Systems](https://github.com/Russian-Dude/exECS/wiki/System) and [SingletonEntities](https://github.com/Russian-Dude/exECS/wiki/Entity#singleton-entity) are WorldAccessors. The code examples below show the optimizations of Systems, but the same applies to SingletonEntities.
 
 ### Entity-Component related method calls
 
