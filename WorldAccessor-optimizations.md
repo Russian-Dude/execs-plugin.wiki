@@ -13,7 +13,7 @@ Before:
 ```kotlin
 class MySystem : IterableActingSystem(/* ... */) {
 
-    override fun act(entity: Entity, delta: Double) {
+    override fun act(entity: Entity) {
         entity.getComponent<MyComponent>()
     }
 }
@@ -27,7 +27,7 @@ class MySystem : IterableActingSystem(/* ... */) {
     @GeneratedComponentMapperProperty(MyComponent::class)
     var generated_component_mapper_for_MyComponent: ComponentMapper<MyComponent>? = null
 
-    override fun act(entity: Int, delta: Double) {
+    override fun act(entity: Int) {
         generated_component_mapper_for_MyComponent[entity]
     }
 }
