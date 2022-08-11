@@ -13,7 +13,6 @@ class MyComponent : Component {
     companion object {
         
         @JvmField
-        @JvmStatic
         @Transient
         @GeneratedTypeIdProperty(Component::class, MyComponent::class)
         var execs_generated_component_type_id_property_for_MyComponent: Int = -1
@@ -35,7 +34,6 @@ class MyEvent : Event {
     companion object {
         
         @JvmField
-        @JvmStatic
         @Transient
         @GeneratedTypeIdProperty(Event::class, MyEvent::class)
         var execs_generated_event_type_id_property_for_MyEvent: Int = -1
