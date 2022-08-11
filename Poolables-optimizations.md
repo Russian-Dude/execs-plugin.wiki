@@ -23,7 +23,6 @@ class MyPoolableClass : Poolable {
     companion object {
 
         @JvmField
-        @JvmStatic
         @Transient
         @GeneratedDefaultPoolProperty(MyPoolableClass::class)
         val execs_generated_pool_for_MyPoolableClass = Pool { MyPoolableClass() }
