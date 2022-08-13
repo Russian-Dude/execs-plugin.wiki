@@ -1,7 +1,7 @@
-Default implementation for creating, storing, and accessing the default pool is based on hashmap. ExECS compiler plugin will instead generate a default pool property inside the companion object for each [Pooalble](https://github.com/Russian-Dude/exECS/wiki/Poolable). Function calls that require access to the default pool will be replaced by direct access to the generated property.
+The default implementation for creating, storing, and accessing the default pool is based on a hashmap. ExECS compiler plugin will instead generate a default pool property inside the companion object for each [Pooalble](https://github.com/Russian-Dude/exECS/wiki/Poolable). Function calls that require access to the default pool will be replaced by direct access to the generated property.
 
-In order for the default Pool to be created, at least one constructor of Poolable class should have no arguments or all arguments must be optional. If none of the constructors meets this requirement, then default Pool will not be generated. Priority of constructors default Pool will look for is as follows:
-1. Constructor annotated with @ConstructorForDefaultPool. If annotated constructor has non optional arguments, or more than one constructor is annotated, an exception will be thrown
+In order for the default Pool to be created, at least one constructor of Poolable class should have no arguments or all arguments must be optional. If none of the constructors meets this requirement, then the default Pool will not be generated. Priority of constructors default Pool will look for is as follows:
+1. Constructor annotated with @ConstructorForDefaultPool. If the annotated constructor has non-optional arguments, or more than one constructor is annotated, an exception will be thrown
 2. Primary constructor
 3. Other constructors
 
@@ -16,9 +16,11 @@ After:
 ```kotlin
 class MyPoolableClass : Poolable {
 
-    @JvmField
     @Transient
     override var pool: Pool<Poolable>? = null
+
+    @Transient
+    override var isInPool: Boolean = false
 
     companion object {
 
