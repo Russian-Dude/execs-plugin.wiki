@@ -14,7 +14,7 @@ class MyComponent : Component {
         
         @Transient
         @GeneratedTypeIdProperty(Component::class, MyComponent::class)
-        var execs_generated_component_type_id_property_for_MyComponent: Int = -1
+        val execs_generated_component_type_id_property_for_MyComponent: Int = ExEcsGeneratedCalls.getComponentTypeId<MyComponent>()
 
     }
 }
@@ -34,7 +34,7 @@ class MyEvent : Event {
         
         @Transient
         @GeneratedTypeIdProperty(Event::class, MyEvent::class)
-        var execs_generated_event_type_id_property_for_MyEvent: Int = -1
+        val execs_generated_event_type_id_property_for_MyEvent: Int = ExEcsGeneratedCalls.getEventTypeId<MyEvent>()
 
     }
 }
