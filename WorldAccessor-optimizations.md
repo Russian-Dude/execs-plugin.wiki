@@ -40,7 +40,7 @@ Before:
 ```kotlin
 class MySystem : ActingSystem() {
 
-    override fun act(delta: Double) {
+    override fun act() {
         getSystem<MyOtherSystem>()
     }
 }
@@ -55,7 +55,7 @@ class MySystem : ActingSystem() {
     @CachedSystemProperty(MyOtherSystem::class)
     var cached_system_property_for_MyOtherSystem: MyOtherSystem? = null
 
-    override fun act(delta: Double) {
+    override fun act() {
         cached_system_property_for_MyOtherSystem
     }
 }
