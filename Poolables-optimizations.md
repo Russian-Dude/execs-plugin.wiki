@@ -55,6 +55,20 @@ After:
 entity.addComponent(MyPoolableComponent.execs_generated_pool_for_MyPoolableComponent.obtain())
 ```
 
+Before:
+```kotlin
+val myBlueprint = EntityBlueprint {
+    withComponent<MyPoolableComponent>()
+}
+```
+
+After:
+```kotlin
+val myBlueprint = EntityBlueprint {
+    withComponent(MyPoolableComponent.execs_generated_pool_for_MyPoolableComponent.obtain())
+}
+```
+
 ## Queuing an Event from the default Pool
 
 Before:
